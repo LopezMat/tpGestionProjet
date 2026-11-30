@@ -2,7 +2,7 @@
 
 # Portefeuille des projets
 
-> **Fichier généré** le 2026-11-29 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
+> **Fichier généré** le 2026-11-30 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
 
 ## Vue d'ensemble
 
@@ -22,6 +22,7 @@
 | esn-interne | Surcharge | nadia : 19,0 h assignées pour 17,9 h de capacité allouée (106,0 %) |
 | reservation-coworking | Critique | T-029 « Sauvegarde quotidienne et limite d'âge de 30 jours (outillage) » est ouvert (A_FAIRE) |
 | reservation-coworking | Utilisation (info) | claire utilisé à 39,3 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
+| (équipe) | Préavis de départ | hugo part le 2026-12-04 : 4 j ouvrés de préavis (S1-R8) |
 
 ## Décisions humaines attendues
 
