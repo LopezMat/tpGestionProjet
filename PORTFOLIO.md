@@ -2,7 +2,7 @@
 
 # Portefeuille des projets
 
-> **Fichier généré** le 2026-12-05 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
+> **Fichier généré** le 2026-12-06 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
 
 ## Vue d'ensemble
 
