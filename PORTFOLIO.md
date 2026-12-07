@@ -2,7 +2,7 @@
 
 # Portefeuille des projets
 
-> **Fichier généré** le 2026-12-06 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
+> **Fichier généré** le 2026-12-07 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
 
 ## Vue d'ensemble
 
@@ -16,18 +16,18 @@
 | Projet | Type | Détail |
 |---|---|---|
 | esn-interne | Délais | fin projetée le 2027-02-02 après la deadline du 2027-01-15 (+12 j ouvrés) (S1-R11) |
-| esn-interne | Sans mise à jour | T-016 EN_COURS sans mise à jour depuis 5 j ouvrés (dernière : 2026-11-27) (S1-R12) |
+| esn-interne | Sans mise à jour | T-016 EN_COURS sans mise à jour depuis 6 j ouvrés (dernière : 2026-11-27) (S1-R12) |
 | esn-interne | Utilisation (info) | claire utilisé à 20,4 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
 | esn-interne | Surcharge | karim : 7,0 h assignées pour 7,0 h de capacité allouée (100,0 %) |
 | esn-interne | Surcharge | nadia : 19,0 h assignées pour 15,7 h de capacité allouée (121,2 %) |
 | reservation-coworking | Délais | fin projetée le 2026-12-23 après la deadline du 2026-12-18 (+3 j ouvrés) (S1-R11) |
 | reservation-coworking | Critique | T-029 « Sauvegarde quotidienne et limite d'âge de 30 jours (outillage) » est ouvert (A_FAIRE) |
-| reservation-coworking | Sans mise à jour | T-008 EN_COURS sans mise à jour depuis 5 j ouvrés (dernière : 2026-11-27) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-039 EN_COURS sans mise à jour depuis 6 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-041 EN_COURS sans mise à jour depuis 6 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-066 EN_COURS sans mise à jour depuis 6 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-067 EN_COURS sans mise à jour depuis 6 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-104 EN_COURS sans mise à jour depuis 6 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-008 EN_COURS sans mise à jour depuis 6 j ouvrés (dernière : 2026-11-27) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-039 EN_COURS sans mise à jour depuis 7 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-041 EN_COURS sans mise à jour depuis 7 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-066 EN_COURS sans mise à jour depuis 7 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-067 EN_COURS sans mise à jour depuis 7 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-104 EN_COURS sans mise à jour depuis 7 j ouvrés (dernière : 2026-11-26) (S1-R12) |
 
 ## Décisions humaines attendues
 
