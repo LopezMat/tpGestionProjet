@@ -2,7 +2,7 @@
 
 # Tableau de bord — Coworking Les Arcades (Perpignan) (`reservation-coworking`)
 
-> **Fichier généré** le 2026-12-12 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
+> **Fichier généré** le 2026-12-13 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
 
 ## Synthèse
 
@@ -102,7 +102,7 @@ Aucun.
 
 ## Utilisation des salariés (AF9, indicateur)
 
-Période : du 2026-12-12 au 2026-12-18. Heures restantes assignées ÷ capacité allouée sur la période (calendrier et jours fériés compris). Sous 50,0 %, proposer d'ajuster l'allocation ; jamais de ticket artificiel.
+Période : du 2026-12-13 au 2026-12-18. Heures restantes assignées ÷ capacité allouée sur la période (calendrier et jours fériés compris). Sous 50,0 %, proposer d'ajuster l'allocation ; jamais de ticket artificiel.
 
 | Salarié | Allocation | h restantes assignées | Capacité allouée | Utilisation | Observation |
 |---|---|---|---|---|---|
@@ -114,13 +114,13 @@ Période : du 2026-12-12 au 2026-12-18. Heures restantes assignées ÷ capacité
 
 ```mermaid
 gantt
-    title Planning — reservation-coworking (calculé le 2026-12-12)
+    title Planning — reservation-coworking (calculé le 2026-12-13)
     dateFormat YYYY-MM-DD
     axisFormat %d/%m
     section agent analyste-besoin
     T-001 Rédaction du CDC :done, t001, 2026-11-24, 2026-11-25
     T-003 Validation du CDC :done, t003, 2026-11-24, 2026-11-25
-    T-101 SIMULATION — Révision du CDC v1.1 (DEC-020) :active, t101, 2026-12-12, 2026-12-13
+    T-101 SIMULATION — Révision du CDC v1.1 (DEC-020) :active, t101, 2026-12-13, 2026-12-14
     section agent architecte
     T-004 Architecture :done, t004, 2026-11-24, 2026-11-25
     T-005 Choix techniques :done, t005, 2026-11-24, 2026-11-25
@@ -153,11 +153,11 @@ gantt
     T-060 Garde-fou de la fixture destructrice des tests de migration  :done, t060, 2026-11-25, 2026-11-26
     T-061 Contraintes sur l'e-mail et les champs vides de « utilisateu :t061, 2026-12-18, 2026-12-19
     T-062 Instant hors fuseau de Paris non converti dans « regles » (c :done, t062, 2026-11-25, 2026-11-26
-    T-063 En-têtes de sécurité et contrôle de l'en-tête Host (constats :active, t063, 2026-12-12, 2026-12-13
+    T-063 En-têtes de sécurité et contrôle de l'en-tête Host (constats :active, t063, 2026-12-13, 2026-12-14
     T-069 API de consultation sans réponse si une connexion poolée gèl :t069, 2026-12-22, 2026-12-23
     T-070 Test manquant T-054 (503 sur statement_timeout) :t070, 2026-12-22, 2026-12-23
     T-071 Journal d'accès sans chaîne de requête (constat 15) :done, t071, 2026-11-25, 2026-11-26
-    T-073 En-têtes de sécurité sur la 500 interne (constat 16) :active, t073, 2026-12-12, 2026-12-13
+    T-073 En-têtes de sécurité sur la 500 interne (constat 16) :active, t073, 2026-12-13, 2026-12-14
     T-079 Verrou des dépendances avec empreintes, image Python figée,  :t079, 2026-12-22, 2026-12-24
     section agent dev-frontend
     T-022 Front socle (connexion, mot de passe, navigation) (F-04) :t022, 2026-12-14, 2026-12-15
@@ -183,7 +183,7 @@ gantt
     T-042 Tests (2/2) — rapport de tests de la livraison :t042, 2026-12-22, 2026-12-23
     T-067 Tests (3/3) — vérification des correctifs de l'audit d'incré :active, t067, 2026-12-22, 2026-12-24
     section agent veilleur
-    T-077 Veille :active, t077, 2026-12-12, 2026-12-13
+    T-077 Veille :active, t077, 2026-12-13, 2026-12-14
     section salarie claire
     T-007 Validation du budget et des délais :done, t007, 2026-11-24, 2026-11-26
     T-009 Points client (mention de confidentialité, F-08, recette) :t009, 2026-12-14, 2026-12-16
@@ -237,7 +237,7 @@ gantt
 ## Hypothèses de calcul
 
 - Taux : agent 15,00 €/h ; salarié : coût journalier ÷ 7 (ARCHITECTURE § 8). Le budget consommé compte aussi le temps passé sur les tickets ANNULE.
-- Ordonnancement à partir du 2026-12-12 : dépendances, puis priorité (critique → basse), puis id ; un ticket à la fois par assigné.
+- Ordonnancement à partir du 2026-12-13 : dépendances, puis priorité (critique → basse), puis id ; un ticket à la fois par assigné.
 - Capacité : agent 7,0 h par jour ouvré ; salarié capacite_h_semaine ÷ 5 × allocation au projet × capacité restante du calendrier (temps partiel moyenné sur 5 jours) ; nulle avant l'arrivée et après le départ.
 - Jours ouvrés : hors samedis, dimanches et jours fériés d'`equipe/calendrier.md`.
 - Les tickets BLOQUE et ATTENTE_HUMAIN sont supposés débloqués aujourd'hui ; leur date de fin est donc optimiste.

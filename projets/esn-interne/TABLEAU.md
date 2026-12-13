@@ -2,7 +2,7 @@
 
 # Tableau de bord — ESN (projet interne) (`esn-interne`)
 
-> **Fichier généré** le 2026-12-12 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
+> **Fichier généré** le 2026-12-13 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
 
 ## Synthèse
 
@@ -82,7 +82,7 @@ Aucune décision attendue.
 
 ## Utilisation des salariés (AF9, indicateur)
 
-Période : du 2026-12-12 au 2027-01-15. Heures restantes assignées ÷ capacité allouée sur la période (calendrier et jours fériés compris). Sous 50,0 %, proposer d'ajuster l'allocation ; jamais de ticket artificiel.
+Période : du 2026-12-13 au 2027-01-15. Heures restantes assignées ÷ capacité allouée sur la période (calendrier et jours fériés compris). Sous 50,0 %, proposer d'ajuster l'allocation ; jamais de ticket artificiel.
 
 | Salarié | Allocation | h restantes assignées | Capacité allouée | Utilisation | Observation |
 |---|---|---|---|---|---|
@@ -95,7 +95,7 @@ Période : du 2026-12-12 au 2027-01-15. Heures restantes assignées ÷ capacité
 
 ```mermaid
 gantt
-    title Planning — esn-interne (calculé le 2026-12-12)
+    title Planning — esn-interne (calculé le 2026-12-13)
     dateFormat YYYY-MM-DD
     axisFormat %d/%m
     section agent chef-de-projet
@@ -111,8 +111,8 @@ gantt
     T-024 Préparation de la PR de règles A6 (DEC-025) — règle 6 du che :t024, 2026-12-14, 2026-12-16
     section agent dev-frontend
     T-025 Améliorations de la page « Le bureau » — info-bulle au survo :done, t025, 2026-11-27, 2026-11-28
-    T-026 Page « Le bureau » — son court d'alerte BLOQUE / ATTENTE_HUM :t026, 2026-12-12, 2026-12-13
-    T-027 Page « Le bureau » — info-bulle non rafraîchie en Replay sou :t027, 2026-12-12, 2026-12-13
+    T-026 Page « Le bureau » — son court d'alerte BLOQUE / ATTENTE_HUM :t026, 2026-12-13, 2026-12-14
+    T-027 Page « Le bureau » — info-bulle non rafraîchie en Replay sou :t027, 2026-12-13, 2026-12-14
     section salarie claire
     T-007 Encadrement de Léa (T-006) — recette fonctionnelle :t007, 2026-12-14, 2026-12-17
     T-014 Encadrement de Léa (T-013) — relation client :t014, 2026-12-16, 2026-12-22
@@ -137,7 +137,7 @@ gantt
 ## Hypothèses de calcul
 
 - Taux : agent 15,00 €/h ; salarié : coût journalier ÷ 7 (ARCHITECTURE § 8). Le budget consommé compte aussi le temps passé sur les tickets ANNULE.
-- Ordonnancement à partir du 2026-12-12 : dépendances, puis priorité (critique → basse), puis id ; un ticket à la fois par assigné.
+- Ordonnancement à partir du 2026-12-13 : dépendances, puis priorité (critique → basse), puis id ; un ticket à la fois par assigné.
 - Capacité : agent 7,0 h par jour ouvré ; salarié capacite_h_semaine ÷ 5 × allocation au projet × capacité restante du calendrier (temps partiel moyenné sur 5 jours) ; nulle avant l'arrivée et après le départ.
 - Jours ouvrés : hors samedis, dimanches et jours fériés d'`equipe/calendrier.md`.
 - Les tickets BLOQUE et ATTENTE_HUMAIN sont supposés débloqués aujourd'hui ; leur date de fin est donc optimiste.
