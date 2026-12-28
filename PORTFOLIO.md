@@ -2,7 +2,7 @@
 
 # Portefeuille des projets
 
-> **Fichier généré** le 2026-12-27 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
+> **Fichier généré** le 2026-12-28 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
 
 ## Vue d'ensemble
 
@@ -16,19 +16,19 @@
 | Projet | Type | Détail |
 |---|---|---|
 | esn-interne | Délais | fin projetée le 2027-02-22 après la deadline du 2027-01-15 (+26 j ouvrés) (S1-R11) |
-| esn-interne | Sans mise à jour | T-016 EN_COURS sans mise à jour depuis 19 j ouvrés (dernière : 2026-11-27) (S1-R12) |
+| esn-interne | Sans mise à jour | T-016 EN_COURS sans mise à jour depuis 20 j ouvrés (dernière : 2026-11-27) (S1-R12) |
 | esn-interne | Utilisation (info) | claire utilisé à 40,8 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
 | esn-interne | Surcharge | karim : 7,0 h assignées pour 3,5 h de capacité allouée (200,0 %) |
 | esn-interne | Surcharge | lea : 25,0 h assignées pour 24,5 h de capacité allouée (102,0 %) |
 | esn-interne | Surcharge | nadia : 19,0 h assignées pour 7,8 h de capacité allouée (242,3 %) |
 | reservation-coworking | Délais | fin projetée le 2027-01-20 après la deadline du 2026-12-18 (+21 j ouvrés) (S1-R11) |
 | reservation-coworking | Critique | T-029 « Sauvegarde quotidienne et limite d'âge de 30 jours (outillage) » est ouvert (A_FAIRE) |
-| reservation-coworking | Sans mise à jour | T-008 EN_COURS sans mise à jour depuis 19 j ouvrés (dernière : 2026-11-27) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-039 EN_COURS sans mise à jour depuis 20 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-041 EN_COURS sans mise à jour depuis 20 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-066 EN_COURS sans mise à jour depuis 20 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-067 EN_COURS sans mise à jour depuis 20 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-104 EN_COURS sans mise à jour depuis 20 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-008 EN_COURS sans mise à jour depuis 20 j ouvrés (dernière : 2026-11-27) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-039 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-041 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-066 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-067 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-104 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
 | reservation-coworking | Utilisation (info) | claire utilisé à 34,7 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
 | reservation-coworking | Utilisation (info) | nadia utilisé à 47,3 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
 
