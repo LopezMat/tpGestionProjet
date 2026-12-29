@@ -2,35 +2,34 @@
 
 # Portefeuille des projets
 
-> **Fichier généré** le 2026-12-28 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
+> **Fichier généré** le 2026-12-29 par `scripts/tableau.py` à partir des tickets, seule source de vérité (R9). Toute modification à la main sera écrasée à la prochaine génération.
 
 ## Vue d'ensemble
 
 | Projet | Client | Type | État | Avancement | Budget consommé / prévu | % | Fin projetée | Deadline | Écart (j ouvrés) | BLOQUE | ATTENTE_HUMAIN | Alertes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [esn-interne](projets/esn-interne/TABLEAU.md) | ESN (projet interne) | interne | en_cours | 17,7 % | 226,50 € / 4 360,00 € | 5,2 % | 2027-02-22 | 2027-01-15 | +26 | 0 | 0 | 6 |
-| [reservation-coworking](projets/reservation-coworking/TABLEAU.md) | Coworking Les Arcades (Perpignan) | metier | en_cours | 25,7 % | 1 268,96 € / 4 200,00 € | 30,2 % | 2027-01-20 | 2026-12-18 | +21 | 0 | 0 | 10 |
+| [esn-interne](projets/esn-interne/TABLEAU.md) | ESN (projet interne) | interne | en_cours | 17,7 % | 226,50 € / 4 360,00 € | 5,2 % | 2027-02-23 | 2027-01-15 | +27 | 0 | 0 | 6 |
+| [reservation-coworking](projets/reservation-coworking/TABLEAU.md) | Coworking Les Arcades (Perpignan) | metier | en_cours | 25,7 % | 1 268,96 € / 4 200,00 € | 30,2 % | 2027-01-20 | 2026-12-18 | +21 | 0 | 0 | 9 |
 
 ## Alertes
 
 | Projet | Type | Détail |
 |---|---|---|
-| esn-interne | Délais | fin projetée le 2027-02-22 après la deadline du 2027-01-15 (+26 j ouvrés) (S1-R11) |
-| esn-interne | Sans mise à jour | T-016 EN_COURS sans mise à jour depuis 20 j ouvrés (dernière : 2026-11-27) (S1-R12) |
-| esn-interne | Utilisation (info) | claire utilisé à 40,8 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
+| esn-interne | Délais | fin projetée le 2027-02-23 après la deadline du 2027-01-15 (+27 j ouvrés) (S1-R11) |
+| esn-interne | Sans mise à jour | T-016 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-27) (S1-R12) |
+| esn-interne | Utilisation (info) | claire utilisé à 44,0 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
 | esn-interne | Surcharge | karim : 7,0 h assignées pour 3,5 h de capacité allouée (200,0 %) |
-| esn-interne | Surcharge | lea : 25,0 h assignées pour 24,5 h de capacité allouée (102,0 %) |
-| esn-interne | Surcharge | nadia : 19,0 h assignées pour 7,8 h de capacité allouée (242,3 %) |
+| esn-interne | Surcharge | lea : 25,0 h assignées pour 22,8 h de capacité allouée (109,9 %) |
+| esn-interne | Surcharge | nadia : 19,0 h assignées pour 7,3 h de capacité allouée (261,0 %) |
 | reservation-coworking | Délais | fin projetée le 2027-01-20 après la deadline du 2026-12-18 (+21 j ouvrés) (S1-R11) |
 | reservation-coworking | Critique | T-029 « Sauvegarde quotidienne et limite d'âge de 30 jours (outillage) » est ouvert (A_FAIRE) |
-| reservation-coworking | Sans mise à jour | T-008 EN_COURS sans mise à jour depuis 20 j ouvrés (dernière : 2026-11-27) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-039 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-041 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-066 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-067 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Sans mise à jour | T-104 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-26) (S1-R12) |
-| reservation-coworking | Utilisation (info) | claire utilisé à 34,7 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
-| reservation-coworking | Utilisation (info) | nadia utilisé à 47,3 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
+| reservation-coworking | Sans mise à jour | T-008 EN_COURS sans mise à jour depuis 21 j ouvrés (dernière : 2026-11-27) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-039 EN_COURS sans mise à jour depuis 22 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-041 EN_COURS sans mise à jour depuis 22 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-066 EN_COURS sans mise à jour depuis 22 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-067 EN_COURS sans mise à jour depuis 22 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Sans mise à jour | T-104 EN_COURS sans mise à jour depuis 22 j ouvrés (dernière : 2026-11-26) (S1-R12) |
+| reservation-coworking | Utilisation (info) | claire utilisé à 36,8 % de sa capacité allouée : ajuster l'allocation ? (AF9, indicateur) |
 
 ## Décisions humaines attendues
 
@@ -52,24 +51,24 @@ Tickets `formation` ouverts des projets internes (S1-R6, S1-R13).
 
 | Projet | Ticket | Titre | Assigné | Statut | Estimation | Fin prévue |
 |---|---|---|---|---|---|---|
-| esn-interne | T-002 | Formation Nadia — supervision (journée du 2026-12-03, EV-002) | salarie:nadia | A_FAIRE | 7,0 h | 2027-01-14 |
-| esn-interne | T-003 | Formation Léa — securite-applicative (1/2) autoformation guidée | salarie:lea | A_FAIRE | 7,0 h | 2026-12-31 |
-| esn-interne | T-004 | Formation Léa — revue humaine et securite-applicative (2/2) revues en double avec Karim | salarie:lea | A_FAIRE | 4,0 h | 2027-01-06 |
-| esn-interne | T-006 | Formation Léa — recette-fonctionnelle en binôme avec Claire | salarie:lea | A_FAIRE | 4,0 h | 2027-01-08 |
-| esn-interne | T-008 | Formation Karim — sauvegarde-restauration (restauration réelle en binôme avec Nadia) | salarie:karim | A_FAIRE | 5,0 h | 2027-02-22 |
-| esn-interne | T-010 | Formation Léa — docker (autoformation et binôme avec Nadia) | salarie:lea | A_FAIRE | 7,0 h | 2027-02-05 |
-| esn-interne | T-012 | Formation Nadia — documentation (guide d'exploitation Docker et restauration) | salarie:nadia | A_FAIRE | 7,0 h | 2027-02-01 |
-| esn-interne | T-013 | Formation Léa — relation-client en binôme avec Claire | salarie:lea | A_FAIRE | 3,0 h | 2027-02-09 |
+| esn-interne | T-002 | Formation Nadia — supervision (journée du 2026-12-03, EV-002) | salarie:nadia | A_FAIRE | 7,0 h | 2027-01-15 |
+| esn-interne | T-003 | Formation Léa — securite-applicative (1/2) autoformation guidée | salarie:lea | A_FAIRE | 7,0 h | 2027-01-04 |
+| esn-interne | T-004 | Formation Léa — revue humaine et securite-applicative (2/2) revues en double avec Karim | salarie:lea | A_FAIRE | 4,0 h | 2027-01-07 |
+| esn-interne | T-006 | Formation Léa — recette-fonctionnelle en binôme avec Claire | salarie:lea | A_FAIRE | 4,0 h | 2027-01-11 |
+| esn-interne | T-008 | Formation Karim — sauvegarde-restauration (restauration réelle en binôme avec Nadia) | salarie:karim | A_FAIRE | 5,0 h | 2027-02-23 |
+| esn-interne | T-010 | Formation Léa — docker (autoformation et binôme avec Nadia) | salarie:lea | A_FAIRE | 7,0 h | 2027-02-08 |
+| esn-interne | T-012 | Formation Nadia — documentation (guide d'exploitation Docker et restauration) | salarie:nadia | A_FAIRE | 7,0 h | 2027-02-02 |
+| esn-interne | T-013 | Formation Léa — relation-client en binôme avec Claire | salarie:lea | A_FAIRE | 3,0 h | 2027-02-10 |
 
 ## Équipe : allocation et utilisation
 
 | Salarié | Statut | Niveau | Allocation totale | Par projet | Utilisation (AF9) |
 |---|---|---|---|---|---|
-| claire | actif | expert | 25 % | esn-interne 5 %, reservation-coworking 20 % | esn-interne 40,8 %, reservation-coworking 34,7 % |
+| claire | actif | expert | 25 % | esn-interne 5 %, reservation-coworking 20 % | esn-interne 44,0 %, reservation-coworking 36,8 % |
 | hugo | depart_prevu | debutant | 0 % | aucune | — |
 | karim | actif | expert | 25 % | esn-interne 5 %, reservation-coworking 20 % | esn-interne 200,0 %, reservation-coworking 64,6 % |
-| lea | conges | confirme | 25 % | esn-interne 25 % | esn-interne 102,0 % |
-| nadia | actif | confirme | 60 % | esn-interne 10 %, reservation-coworking 50 % | esn-interne 242,3 %, reservation-coworking 47,3 % |
+| lea | conges | confirme | 25 % | esn-interne 25 % | esn-interne 109,9 % |
+| nadia | actif | confirme | 60 % | esn-interne 10 %, reservation-coworking 50 % | esn-interne 261,0 %, reservation-coworking 50,2 % |
 
 ## Événements d'équipe à venir
 
